@@ -1,4 +1,4 @@
-# CustomEditText
+# someshe
 A Collection of features are wrapped into single UI element. By adding a line code in xml, able to access these features,rectangular view with corner radius, font color etc.
 
 # Features
@@ -12,11 +12,11 @@ A Collection of features are wrapped into single UI element. By adding a line co
     
 the above features are done through xml file.    
 
-<a href="http://www.methodscount.com/?lib=com.libizo%3Acustomedittext%3A1.0.2"><img src="https://img.shields.io/badge/Methods count-84-e91e63.svg"/></a>  <a href="http://www.methodscount.com/?lib=com.libizo%3Acustomedittext%3A1.0.2"><img src="https://img.shields.io/badge/Size-34 KB-e91e63.svg"/></a>
+<a href="http://www.methodscount.com/?lib=com.libizo%3Asomeshe%3A1.0.2"><img src="https://img.shields.io/badge/Methods count-84-e91e63.svg"/></a>  <a href="http://www.methodscount.com/?lib=com.libizo%3Asomeshe%3A1.0.2"><img src="https://img.shields.io/badge/Size-34 KB-e91e63.svg"/></a>
 
-<a href='https://bintray.com/rajagopalr3/CustomEditText/customedittext/_latestVersion'><img src='https://api.bintray.com/packages/rajagopalr3/CustomEditText/customedittext/images/download.svg'></a>
+<a href='https://bintray.com/rajagopalr3/someshe/someshe/_latestVersion'><img src='https://api.bintray.com/packages/rajagopalr3/someshe/someshe/images/download.svg'></a>
 
-<a href='https://bintray.com/rajagopalr3/CustomEditText/customedittext?source=watch' alt='Get automatic notifications about new "customedittext" versions'><img src='https://www.bintray.com/docs/images/bintray_badge_color.png'></a>
+<a href='https://bintray.com/rajagopalr3/someshe/someshe?source=watch' alt='Get automatic notifications about new "someshe" versions'><img src='https://www.bintray.com/docs/images/bintray_badge_color.png'></a>
 
 ![Screenshot](screenshot_1.png)
 
@@ -28,7 +28,7 @@ the above features are done through xml file.
 ```
 
 dependencies {
-    implementation 'com.libizo:customedittext:1.0.6'
+    implementation 'com.libizo:someshe:1.0.6'
 }
 
 
@@ -36,24 +36,24 @@ dependencies {
 # Import as Module
 Download the below .aar file and add as module into your project
 
-[Donwload module])https://github.com/Rajagopalr3/CustomEditText/blob/master/customedittext-1.0.4.aar
+[Donwload module])https://github.com/Rajagopalr3/someshe/blob/master/someshe-1.0.4.aar
 
 
 ```
 
 dependencies {
-     implementation project(':customedittext')
+     implementation project(':someshe')
 }
 
 Add this into settings.gradle file:
-include ':customedittext'
+include ':someshe'
 
 ```
 
 # XML
 
 ```
- <com.libizo.CustomEditText
+ <com.libizo.someshe
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_margin="5dp"
